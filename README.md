@@ -33,7 +33,7 @@
 
 Основное портфолио находится в репозитории [Projects_school21](https://github.com/alzkv/Projects_school21):
 
-- Kubernetes-платформа для Bank of Anthos;
+- [Kubernetes-платформа для Bank of Anthos](https://github.com/alzkv/bank-of-anthos-devops);
 - CI/CD pipeline с GitLab Runner и staging;
 - микросервисное приложение в Docker Swarm;
 - стек наблюдаемости Prometheus, Grafana, Loki и Alertmanager;
