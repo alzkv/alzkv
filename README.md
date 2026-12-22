@@ -36,9 +36,8 @@
 - [Kubernetes-платформа для Bank of Anthos](https://github.com/alzkv/bank-of-anthos-devops);
 - CI/CD pipeline с GitLab Runner и staging;
 - микросервисное приложение в Docker Swarm;
-- стек наблюдаемости Prometheus, Grafana, Loki и Alertmanager;
-- Python backend игры с PostgreSQL и SQLAlchemy;
-- рекурсивные SQL-запросы для задачи коммивояжёра.
+- стек мониторинга Prometheus, Grafana, Loki и Alertmanager;
+- Python backend с PostgreSQL;
 
 ## Практическая автоматизация
 
@@ -57,6 +56,3 @@
 - Stepik — «Поколение Python»: курс для начинающих;
 - Stepik — «Основы программирования на C».
 
-## Контакты
-
-Контактные данные доступны в резюме и не дублируются в открытом README.
